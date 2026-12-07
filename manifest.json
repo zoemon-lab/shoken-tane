@@ -2,7 +2,7 @@
   "name": "ショケンのたね｜担任所見づくりアプリ",
   "short_name": "ショケンのたね",
   "description": "担任の一問一答と生徒の自己評価から、決めた体裁で所見の文章をつくります。データは端末の中だけ。",
-  "id": "./",
+  "id": "/shoken-tane/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
